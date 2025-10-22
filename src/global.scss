@@ -35,3 +35,47 @@
 /* @import "@ionic/angular/css/palettes/dark.always.css"; */
 /* @import "@ionic/angular/css/palettes/dark.class.css"; */
 @import '@ionic/angular/css/palettes/dark.system.css';
+
+ion-modal.bottom-sheet {
+  /* Backdrop SIEMPRE en el host, no en ::part(content) */
+  --backdrop-opacity: 0.6;
+  --backdrop-opacity-scale: 1;
+  --backdrop-background: rgba(0, 0, 0, 0.85);
+}
+
+
+ion-modal.bottom-sheet::part(content) {
+  border-top-left-radius: 24px;
+  border-top-right-radius: 24px;
+  overflow: hidden;
+}
+
+ion-modal.standard-modal{
+  /* Tamaño y bordes del contenedor */
+  --width: 520px;            /* ajusta según tu diseño */
+  --max-width: 92vw;         /* responsivo */
+  --border-radius: 18px;     /* esquinas redondeadas */
+  --box-shadow: 0 10px 24px rgba(0,0,0,.18);
+
+  /* Backdrop (fondo) */
+  --backdrop-opacity: 0.5;   /* opacidad base */
+  --backdrop-opacity-scale: 1;
+  --backdrop-background: rgba(0,0,0,0.6);
+  --height: 360px;
+}
+
+/* Si usas <ion-content> dentro del modal estándar, habilita scroll interno */
+ion-modal.standard-modal::part(content) {
+  overflow: auto;
+}
+
+
+/* ion-button {
+  --border-radius: 20px;
+} */
+
+
+html.modal-open,
+body.modal-open {
+  overflow: hidden;
+}

@@ -1,0 +1,23 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>  <h3>Buttons List</h3> </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+
+<ion-content class="ion-padding">
+
+
+  <div class="row">
+    @for (b of buttons(); track b.id) {
+      <app-buttons
+        class="col"
+        [label]="b.label"
+        [color]="b.color ?? 'primary'"
+        [fill]="b.fill ?? 'solid'"
+        [loading]="isLoading(b.id)"
+        [onClick]="b.onClick || noop"
+      />
+    }
+  </div>
+</ion-content>

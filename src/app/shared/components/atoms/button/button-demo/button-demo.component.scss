@@ -1,0 +1,12 @@
+/* espacio vertical entre filas */
+.btn-grid .btn-row { margin-bottom: 12px; }
+
+/* si usas la variante size="12" para el caso 1 x BLOCK, limita ancho y centra */
+.one-cell {
+  display: flex;
+  justify-content: center;
+}
+.one-cell app-button {
+  width: 80%;
+  max-width: 420px;
+}

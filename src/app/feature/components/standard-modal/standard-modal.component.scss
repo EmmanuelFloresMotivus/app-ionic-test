@@ -1,0 +1,19 @@
+:host {
+  display: block;
+}
+
+.text {
+  margin: 0 0 16px 0;
+  line-height: 1.45;
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 12px;
+
+  ion-button {
+    flex: 1;
+    --border-radius: 18px; /* pill suave */
+  }
+}
